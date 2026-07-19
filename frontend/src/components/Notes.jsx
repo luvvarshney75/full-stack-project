@@ -9,7 +9,8 @@ const Notes = () => {
   return (
     <>
 {notes.map((note) => (
-  <Noteitem key={note._id} note={note} />
+  <Noteitem key={note._id} note={note} /> 
+  
 ))}
     </>
   )
